@@ -9,3 +9,5 @@ Fonctionnalités :
 * À propos : présentation de la plateforme, de son histoire et de ses valeurs
 * Design responsive : affichage adapté aux ordinateurs et aux smartphones grâce aux media queries
 * Animations : effet de pulsation sur les titres, effet de zoom au survol des cartes
+
+**Lien demo** : https://oussabouh.github.io/front-end_cinema_website/Projet_CineSphere_Bouhamla_Oussama_G11/
